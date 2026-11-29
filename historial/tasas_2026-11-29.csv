@@ -1,0 +1,5 @@
+﻿fecha_consulta,tipo_interes,valor,unidad,frecuencia,fuente
+2026-11-29,Moneda Nacional (TAMN),17.26,porcentaje,anual,SBS
+2026-11-29,Moneda Nacional (TAMN+1),18.26,porcentaje,anual,SBS
+2026-11-29,Moneda Nacional (TAMN+2),19.26,porcentaje,anual,SBS
+2026-11-29,Moneda Extranjera (TAMEX),9.45,porcentaje,anual,SBS
