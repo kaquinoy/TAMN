@@ -1616,3 +1616,6 @@ Calendar,GMT,Reference,Reference.1,Actual,Previous,Consensus,TEForecast,fecha_ca
 2026-12-01,12:30 PM,Inflation Rate YoY,Nov,6.27%,5.25%,,5.2%,2026-12-10
 2026-11-02,09:45 AM,Inflation Rate YoY,Oct,5.25%,4.55%,,4.6%,2026-12-11
 2026-12-01,12:30 PM,Inflation Rate YoY,Nov,6.27%,5.25%,,5.2%,2026-12-11
+2026-11-02,09:45 AM,Inflation Rate YoY,Oct,5.25%,4.55%,,4.6%,2026-12-12
+2026-12-01,12:30 PM,Inflation Rate YoY,Nov,6.27%,5.25%,,5.2%,2026-12-12
+2027-01-01,08:00 AM,Inflation Rate YoY,Dec,,,,,2026-12-12
